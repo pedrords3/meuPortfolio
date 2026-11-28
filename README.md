@@ -19,10 +19,20 @@ assets/
     telas/                     prints da versão para PC
     evolucao/                  prints do protótipo e do desenvolvimento
     video/                     vídeo dos bastidores no editor + capa
+  projetos/karaoke/            Cantoria (karaokê)
+    telas/                     prints do player e do Estúdio
+    video/                     vídeos de uso + capas + player-loop.mp4 (loop sem som da vitrine)
 ```
 
-Os originais em alta resolução ficam em `SemContexto Midias/`, que está no `.gitignore` e não vai para o site.
-O site usa cópias em JPG reduzidas.
+Os originais em alta resolução ficam em `SemContexto Midias/` e `Cantoria Midias/`, que estão no `.gitignore`
+e não vão para o site. O site usa cópias em JPG reduzidas e vídeos recomprimidos (H.264, ~1,2–1,6 Mbps),
+porque o GitHub recusa arquivos acima de 100 MB.
+
+## Cantoria
+
+Vitrine no topo da seção Projetos (`#cantoria`): vídeo em loop, os três vídeos, as telas, recursos e stack.
+Todos os botões abrem a galeria `karaoke` de `projetos.js` pelo `data-index`, então a ordem dos itens importa
+(0–2 vídeos, 3–8 imagens). O loop só baixa e toca quando aparece na tela e não toca com "reduzir movimento".
 
 ## Textos e idioma
 

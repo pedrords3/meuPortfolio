@@ -267,6 +267,133 @@
                 <h2 id="projects-title" data-en="Selected work">Projetos</h2>
             </div>
 
+            <!-- Cantoria (karaokê) -->
+            <article class="case" id="cantoria" aria-labelledby="case-title">
+                <div class="case__head reveal">
+                    <p class="eyebrow eyebrow--case" data-en="Web app · personal project">Aplicação web · projeto pessoal</p>
+                    <h3 class="case__title" id="case-title">Cantoria</h3>
+                    <p class="case__tagline" data-en="Karaoke at home, with the lyrics right on time.">Karaokê em casa, com a letra no tempo certo.</p>
+                </div>
+
+                <div class="case__intro">
+                    <div class="case__text reveal">
+                        <p class="case__lead" data-en="A karaoke that runs in the browser, split in two parts: the <strong>player</strong>, for singing, and the <strong>Studio</strong>, where I add songs and sync the lyrics down to each word.">Um karaokê que roda no navegador, dividido em duas partes: o <strong>player</strong>, para cantar, e o <strong>Estúdio</strong>, onde eu adiciono as músicas e sincronizo a letra até o nível de cada palavra.</p>
+                        <p data-en="Drop in an MP3 and the Studio finds the album, year and cover, then looks for lyrics already synced to the same length as your audio. Whatever is left is fixed on a waveform timeline, using the keyboard and slower playback. In the player, the lyrics light up word by word, duets get one color per voice and the original vocals can be turned down.">Basta arrastar um MP3: o Estúdio encontra álbum, ano e capa e procura uma letra já sincronizada com a mesma duração do áudio. O que faltar se ajusta numa linha do tempo com a forma de onda, pelo teclado e com a música mais lenta. No player, a letra acende palavra por palavra, o dueto tem uma cor para cada voz e dá para abaixar a voz original.</p>
+                        <div class="case__actions">
+                            <button class="btn btn--case view-media-btn" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="0">
+                                <i class="bi bi-play-fill"></i><span data-en="Watch the demos">Ver os vídeos</span>
+                            </button>
+                            <button class="btn btn--ghost view-media-btn" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="3">
+                                <i class="bi bi-images"></i><span data-en="Screenshots">Prints das telas</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button class="case__screen view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="0" data-cursor="Assistir">
+                        <video class="case__loop" muted loop playsinline preload="none" poster="assets/projetos/karaoke/video/player-loop.jpg" width="1280" height="688">
+                            <source src="assets/projetos/karaoke/video/player-loop.mp4" type="video/mp4">
+                        </video>
+                        <span class="case__screen-label"><i class="bi bi-volume-up"></i><span data-en="Watch with sound · 2:54">Assistir com som · 2:54</span></span>
+                    </button>
+                </div>
+
+                <!-- Vídeos -->
+                <div class="case__block">
+                    <div class="shots__head reveal">
+                        <p class="eyebrow eyebrow--case" data-en="Videos / Using it">Vídeos / Na prática</p>
+                    </div>
+                    <div class="case__videos">
+                        <button class="clip view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="0" data-cursor="Assistir">
+                            <span class="clip__img">
+                                <img src="assets/projetos/karaoke/video/player-dueto.jpg" alt="" loading="lazy" width="1280" height="688">
+                                <i class="bi bi-play-fill"></i>
+                                <em>2:54</em>
+                            </span>
+                            <strong data-en="Singing a duet">Cantando em dueto</strong>
+                            <small data-en="The Seven Angels with the original vocals turned down, one color per voice and the countdown before each verse.">The Seven Angels com a voz original reduzida, uma cor para cada voz e contagem antes de cada trecho.</small>
+                        </button>
+                        <button class="clip view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="1" data-cursor="Assistir">
+                            <span class="clip__img">
+                                <img src="assets/projetos/karaoke/video/estudio-nova-musica.jpg" alt="" loading="lazy" width="1280" height="720">
+                                <i class="bi bi-play-fill"></i>
+                                <em>1:40</em>
+                            </span>
+                            <strong data-en="Adding a new song">Adicionando uma música</strong>
+                            <small data-en="From the MP3 to a song ready to sing: details, cover and synced lyrics found automatically.">Do MP3 até a música pronta para cantar: dados, capa e letra sincronizada encontrados sozinhos.</small>
+                        </button>
+                        <button class="clip view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="2" data-cursor="Assistir">
+                            <span class="clip__img">
+                                <img src="assets/projetos/karaoke/video/estudio-sincronizar.jpg" alt="" loading="lazy" width="1280" height="720">
+                                <i class="bi bi-play-fill"></i>
+                                <em>1:09</em>
+                            </span>
+                            <strong data-en="Syncing in the Studio">Sincronizando no Estúdio</strong>
+                            <small data-en="Marking each line in time over the waveform, using only the keyboard.">Marcando o tempo de cada linha sobre a forma de onda, só com o teclado.</small>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Telas -->
+                <div class="case__block">
+                    <div class="shots__head reveal">
+                        <p class="eyebrow eyebrow--case" data-en="Screens">Telas</p>
+                        <p class="shots__hint" data-en="Click to enlarge">Clique para ampliar</p>
+                    </div>
+                    <div class="shots__grid">
+                        <button class="shot shot--main view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="3" data-cursor="Ver">
+                            <img src="assets/projetos/karaoke/telas/player.jpg" alt="Player do Cantoria com a capa do álbum e a letra de Evidências" loading="lazy" width="1913" height="935">
+                            <span data-en="Player · ready to sing">Player · pronto para cantar</span>
+                        </button>
+                        <button class="shot shot--tall view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="6" data-cursor="Ver">
+                            <img src="assets/projetos/karaoke/telas/biblioteca.jpg" alt="Lista de músicas com capas, duração e marcação de dueto" loading="lazy" width="395" height="912">
+                            <span data-en="Song library">Biblioteca de músicas</span>
+                        </button>
+                        <button class="shot view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="4" data-cursor="Ver">
+                            <img src="assets/projetos/karaoke/telas/estudio.jpg" alt="Estúdio com a forma de onda, os blocos de cada linha e a lista de tempos" loading="lazy" width="1906" height="935">
+                            <span data-en="Sync Studio">Estúdio de sincronização</span>
+                        </button>
+                        <button class="shot shot--center view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="5" data-cursor="Ver">
+                            <img src="assets/projetos/karaoke/telas/buscar-letra.jpg" alt="Busca de letra sincronizada com as versões que têm a mesma duração do áudio" loading="lazy" width="1919" height="940">
+                            <span data-en="Synced lyrics search">Busca de letra sincronizada</span>
+                        </button>
+                        <button class="shot view-media-btn reveal" type="button" data-project="karaoke" data-project-name="Cantoria" data-index="7" data-cursor="Ver">
+                            <img src="assets/projetos/karaoke/telas/nova-musica-itunes.jpg" alt="Nova música: o MP3 enviado e as versões encontradas com álbum, ano e capa" loading="lazy" width="765" height="757">
+                            <span data-en="New song: details and cover">Nova música: dados e capa</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="case__features">
+                    <article class="feature reveal">
+                        <i class="bi bi-mic"></i>
+                        <h4 data-en="Word-by-word player">Player palavra por palavra</h4>
+                        <p data-en="The lyrics fill in as they are sung, with a countdown before each verse, duet mode with one color per voice, speed control and timing adjustment.">A letra se preenche conforme é cantada, com contagem antes de cada trecho, modo dueto com uma cor por voz, controle de velocidade e ajuste de sincronia.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <i class="bi bi-soundwave"></i>
+                        <h4 data-en="Sync Studio">Estúdio de sincronização</h4>
+                        <p data-en="A waveform timeline with draggable blocks, line or word marking with the keyboard, undo/redo and draft recovery.">Linha do tempo com a forma de onda e blocos arrastáveis, marcação por linha ou por palavra pelo teclado, desfazer/refazer e recuperação de rascunho.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <i class="bi bi-magic"></i>
+                        <h4 data-en="Automatic lyrics">Letra automática</h4>
+                        <p data-en="Searches LRCLIB for synced lyrics and ranks them by how close their length is to the audio; the iTunes API fills in album, year and cover.">Busca a letra sincronizada na LRCLIB e ordena as versões pela duração mais próxima do áudio; a API do iTunes completa álbum, ano e capa.</p>
+                    </article>
+                    <article class="feature reveal">
+                        <i class="bi bi-sliders"></i>
+                        <h4 data-en="Vocal reduction">Redução de voz</h4>
+                        <p data-en="Web Audio API cancels what sits in the center of the stereo mix (usually the lead vocal) and puts the bass back, all in real time.">Com a Web Audio API, o som cancela o que está no centro do estéreo (normalmente a voz principal) e devolve os graves, tudo em tempo real.</p>
+                    </article>
+                </div>
+
+                <div class="stack stack--case reveal">
+                    <span data-en="Built with">Feito com</span>
+                    <ul>
+                        <li>JavaScript (ES Modules)</li><li>HTML</li><li>CSS</li><li>Web Audio API</li><li>PHP</li><li>JSON / LRC</li><li>LRCLIB</li><li>iTunes Search API</li><li>PWA</li>
+                    </ul>
+                </div>
+            </article>
+
             <ul class="project-list">
                 <li class="project reveal" data-preview="assets/projetos/hextech/baner.png">
                     <button class="project__link view-media-btn" type="button" data-project="hextech" data-project-name="Hextech Solutions" data-cursor="Ver">
@@ -298,19 +425,9 @@
                     </a>
                     <img class="project__thumb" src="assets/projetos/controleFinanceiro/baner.png?v=2" alt="" loading="lazy">
                 </li>
-                <li class="project reveal" data-preview="assets/projetos/karaoke/baner.png">
-                    <button class="project__link view-media-btn" type="button" data-project="karaoke" data-project-name="Karaoke" data-cursor="Ver">
-                        <span class="project__index">04</span>
-                        <span class="project__name">Karaoke</span>
-                        <span class="project__desc" data-en="Online karaoke to play and sing right in the browser.">Karaokê online para tocar e cantar direto no navegador.</span>
-                        <span class="project__tags">HTML · CSS · Bootstrap · JS · PHP · JSON</span>
-                        <span class="project__action"><span data-en="Media">Mídias</span> <i class="bi bi-play-circle"></i></span>
-                    </button>
-                    <img class="project__thumb" src="assets/projetos/karaoke/baner.png" alt="" loading="lazy">
-                </li>
                 <li class="project reveal" data-preview="assets/projetos/agendaClinica/baner.png">
                     <button class="project__link view-media-btn" type="button" data-project="agendaClinica" data-project-name="Agenda Clínica" data-cursor="Ver">
-                        <span class="project__index">05</span>
+                        <span class="project__index">04</span>
                         <span class="project__name" data-en="Clinic Scheduler">Agenda Clínica</span>
                         <span class="project__desc" data-en="System for booking clinic appointments.">Sistema para agendamento de consultas clínicas.</span>
                         <span class="project__tags">HTML · CSS · Bootstrap · JS · PHP · MySQL</span>
@@ -320,7 +437,7 @@
                 </li>
                 <li class="project reveal" data-preview="assets/projetos/corporativos/baner.png">
                     <button class="project__link view-media-btn" type="button" data-project="corporativos" data-project-name="Projetos Corporativos" data-cursor="Ver">
-                        <span class="project__index">06</span>
+                        <span class="project__index">05</span>
                         <span class="project__name" data-en="Corporate Projects">Projetos Corporativos</span>
                         <span class="project__desc" data-en="Internal systems: a healthcare automation dashboard and an email signature generator.">Sistemas internos: dashboard de automação para saúde e gerador de assinaturas de e-mail.</span>
                         <span class="project__tags">React · Python · PHP · JS · JSON</span>

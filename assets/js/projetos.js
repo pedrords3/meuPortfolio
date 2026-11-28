@@ -1,6 +1,7 @@
 // Mídias de cada projeto (abertas no modal "Mídias" / "Galeria").
 // type: 'video' | 'image'. Textos em { pt, en } seguem o idioma escolhido no site.
 const SEM_CONTEXTO = 'assets/projetos/sem-contexto/';
+const CANTORIA = 'assets/projetos/karaoke/';
 
 const projectMedia = {
     // A ordem importa: os prints da seção do jogo abrem a galeria pelo índice (data-index).
@@ -100,20 +101,64 @@ const projectMedia = {
             thumbnail: 'assets/projetos/hextech/baner.png'
         }
     ],
+    // Cantoria. A ordem importa: a vitrine do projeto abre a galeria pelo índice (data-index).
     karaoke: [
         {
             type: 'video',
-            title: { pt: 'Demonstração do Karaoke', en: 'Karaoke demo' },
-            description: { pt: 'Visão geral do sistema de karaokê online.', en: 'Overview of the online karaoke system.' },
-            path: 'assets/projetos/karaoke/apresentacao.mp4',
-            thumbnail: 'assets/projetos/karaoke/baner.png'
+            title: { pt: 'Cantando em dueto', en: 'Singing a duet' },
+            description: { pt: 'The Seven Angels no player: voz original reduzida, letra acendendo palavra por palavra, uma cor para cada voz e o painel de quem canta agora.', en: 'The Seven Angels in the player: original vocals turned down, lyrics lighting up word by word, one color per voice and the "who sings now" panel.' },
+            path: CANTORIA + 'video/player-dueto.mp4',
+            thumbnail: CANTORIA + 'video/player-dueto.jpg'
         },
         {
             type: 'video',
-            title: { pt: 'Outra demonstração', en: 'Another demo' },
-            description: { pt: 'Outra apresentação do sistema.', en: 'Another walkthrough of the system.' },
-            path: 'assets/projetos/karaoke/apresentacao2.mp4',
-            thumbnail: 'assets/projetos/karaoke/baner.png'
+            title: { pt: 'Adicionando uma música', en: 'Adding a new song' },
+            description: { pt: 'Arrasto o MP3, escolho a versão certa (álbum, ano e capa vêm do iTunes) e o Estúdio já traz a letra sincronizada da LRCLIB.', en: 'I drop in the MP3, pick the right release (album, year and cover come from iTunes) and the Studio brings the synced lyrics from LRCLIB.' },
+            path: CANTORIA + 'video/estudio-nova-musica.mp4',
+            thumbnail: CANTORIA + 'video/estudio-nova-musica.jpg'
+        },
+        {
+            type: 'video',
+            title: { pt: 'Sincronizando no Estúdio', en: 'Syncing in the Studio' },
+            description: { pt: 'Marcando o início e o fim de cada linha com o Enter, acompanhando a forma de onda e a lista de tempos.', en: 'Marking the start and end of each line with Enter, following the waveform and the list of timings.' },
+            path: CANTORIA + 'video/estudio-sincronizar.mp4',
+            thumbnail: CANTORIA + 'video/estudio-sincronizar.jpg'
+        },
+        {
+            type: 'image',
+            title: { pt: 'Player', en: 'Player' },
+            description: { pt: 'Capa, dados do álbum e a letra centralizada. É só apertar Espaço para começar.', en: 'Cover, album details and the lyrics in the middle. Just press Space to start.' },
+            path: CANTORIA + 'telas/player.jpg'
+        },
+        {
+            type: 'image',
+            title: { pt: 'Estúdio de sincronização', en: 'Sync Studio' },
+            description: { pt: 'Forma de onda com os blocos de cada linha e palavra, controles de velocidade e a lista com os tempos de início e fim.', en: 'Waveform with a block for every line and word, speed controls and the list of start and end times.' },
+            path: CANTORIA + 'telas/estudio.jpg'
+        },
+        {
+            type: 'image',
+            title: { pt: 'Busca de letra sincronizada', en: 'Synced lyrics search' },
+            description: { pt: 'Resultados da LRCLIB ordenados pela diferença de duração em relação ao áudio, com prévia da letra antes de usar.', en: 'LRCLIB results sorted by how far their length is from the audio, with a lyrics preview before using one.' },
+            path: CANTORIA + 'telas/buscar-letra.jpg'
+        },
+        {
+            type: 'image',
+            title: { pt: 'Biblioteca de músicas', en: 'Song library' },
+            description: { pt: 'Busca por música ou artista, capas, duração e a marcação das músicas em dueto.', en: 'Search by song or artist, covers, length and a tag for duet songs.' },
+            path: CANTORIA + 'telas/biblioteca.jpg'
+        },
+        {
+            type: 'image',
+            title: { pt: 'Nova música: dados e capa', en: 'New song: details and cover' },
+            description: { pt: 'Depois do upload, o Estúdio sugere as versões encontradas para preencher álbum, ano e capa.', en: 'After the upload, the Studio suggests the releases it found to fill in album, year and cover.' },
+            path: CANTORIA + 'telas/nova-musica-itunes.jpg'
+        },
+        {
+            type: 'image',
+            title: { pt: 'Nova música: upload', en: 'New song: upload' },
+            description: { pt: 'Arraste o arquivo de áudio (MP3, M4A, OGG ou WAV) para começar.', en: 'Drag the audio file (MP3, M4A, OGG or WAV) to get started.' },
+            path: CANTORIA + 'telas/nova-musica.jpg'
         }
     ],
     corporativos: [

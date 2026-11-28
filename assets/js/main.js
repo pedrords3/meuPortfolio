@@ -413,6 +413,25 @@ function showMedia(index) {
     });
 }
 
+/* ---------- vídeo em loop do Cantoria ---------- */
+
+// Sem som e sem autoplay no HTML: só baixa e toca quando aparece na tela, e pausa ao sair dela.
+function initCaseLoop() {
+    const video = document.querySelector('.case__loop');
+    if (!video || state.reducedMotion || !('IntersectionObserver' in window)) return;
+    video.muted = true;
+    const observer = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting && !dom.mediaDialog.open) video.play().catch(() => {});
+        else video.pause();
+    }, { threshold: 0.35 });
+    observer.observe(video);
+    dom.mediaDialog.addEventListener('close', () => {
+        const rect = video.getBoundingClientRect();
+        if (rect.bottom > 0 && rect.top < window.innerHeight) video.play().catch(() => {});
+    });
+    document.querySelectorAll('.view-media-btn').forEach(btn => btn.addEventListener('click', () => video.pause()));
+}
+
 /* ---------- música ---------- */
 
 function initTrack() {
@@ -477,6 +496,7 @@ function init() {
     initCursor();
     initDialogs();
     initMedia();
+    initCaseLoop();
     initTrack();
     initScroll();
 }

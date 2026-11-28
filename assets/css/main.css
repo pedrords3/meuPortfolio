@@ -915,9 +915,9 @@ code {
     transform: none;
 }
 
-.stats .reveal:nth-child(2), .game__features .reveal:nth-child(2), .skills__grid .reveal:nth-child(2), .services__grid .reveal:nth-child(2) { transition-delay: 0.08s; }
-.stats .reveal:nth-child(3), .game__features .reveal:nth-child(3), .skills__grid .reveal:nth-child(3), .services__grid .reveal:nth-child(3) { transition-delay: 0.16s; }
-.stats .reveal:nth-child(4), .game__features .reveal:nth-child(4), .services__grid .reveal:nth-child(4) { transition-delay: 0.24s; }
+.stats .reveal:nth-child(2), .game__features .reveal:nth-child(2), .skills__grid .reveal:nth-child(2), .services__grid .reveal:nth-child(2), .case__features .reveal:nth-child(2), .case__videos .reveal:nth-child(2) { transition-delay: 0.08s; }
+.stats .reveal:nth-child(3), .game__features .reveal:nth-child(3), .skills__grid .reveal:nth-child(3), .services__grid .reveal:nth-child(3), .case__features .reveal:nth-child(3), .case__videos .reveal:nth-child(3) { transition-delay: 0.16s; }
+.stats .reveal:nth-child(4), .game__features .reveal:nth-child(4), .services__grid .reveal:nth-child(4), .case__features .reveal:nth-child(4) { transition-delay: 0.24s; }
 
 /* ---------- jogo ---------- */
 
@@ -1309,6 +1309,328 @@ code {
 
 .projects {
     padding-block: clamp(90px, 12vw, 160px);
+}
+
+/* Cantoria: vitrine do karaokê no topo da seção, com cor própria (rosa e violeta do app). */
+
+.case {
+    --case: #ff5c9a;
+    --case-2: #8b6cff;
+    --case-line: rgba(255, 92, 154, 0.2);
+    position: relative;
+    isolation: isolate;
+    margin-bottom: clamp(90px, 11vw, 150px);
+}
+
+.case::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -140px;
+    right: 0;
+    width: 75%;
+    height: 720px;
+    background: radial-gradient(ellipse at 60% 40%, rgba(139, 108, 255, 0.14), rgba(255, 92, 154, 0.05) 40%, transparent 68%);
+    pointer-events: none;
+}
+
+.eyebrow--case {
+    color: var(--case);
+}
+
+.case__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px 40px;
+}
+
+.case__head .eyebrow {
+    flex-basis: 100%;
+}
+
+.case__title {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-stretch: 118%;
+    font-size: clamp(2.6rem, 8.2vw, 8rem);
+    line-height: 0.9;
+    letter-spacing: -0.045em;
+    text-transform: uppercase;
+    background: linear-gradient(100deg, var(--text) 30%, var(--case) 75%, var(--case-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    padding-bottom: 0.04em;
+}
+
+.case__tagline {
+    max-width: 340px;
+    padding-bottom: 0.5em;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.15rem, 1.8vw, 1.6rem);
+    line-height: 1.2;
+    color: var(--case);
+}
+
+.case__intro {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
+    align-items: center;
+    gap: 40px clamp(32px, 5vw, 80px);
+    margin-top: clamp(40px, 5vw, 64px);
+}
+
+.case__text {
+    display: grid;
+    gap: 18px;
+    color: #b3b8c3;
+    font-size: 1.02rem;
+}
+
+.case__lead {
+    font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+    line-height: 1.45;
+    color: var(--text);
+}
+
+.case__lead strong {
+    font-weight: 600;
+    color: var(--case);
+}
+
+.case__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btn--case {
+    --btn-bg: linear-gradient(100deg, var(--case), var(--case-2));
+    --btn-fg: #fff;
+}
+
+.case__screen {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1280 / 688;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #07070d;
+    box-shadow: 0 40px 100px -30px rgba(139, 108, 255, 0.4);
+}
+
+.case__screen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px var(--case-line);
+    background: linear-gradient(to top, rgba(7, 7, 13, 0.7), transparent 30%);
+    pointer-events: none;
+}
+
+.case__loop {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s var(--ease);
+}
+
+.case__screen:hover .case__loop {
+    transform: scale(1.02);
+}
+
+.case__screen-label {
+    position: absolute;
+    z-index: 1;
+    left: 16px;
+    bottom: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(7, 7, 13, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.case__screen:hover .case__screen-label {
+    background: var(--case);
+}
+
+.case__block {
+    margin-top: clamp(64px, 8vw, 110px);
+}
+
+.case__videos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 28px);
+}
+
+.clip {
+    display: grid;
+    align-content: start;
+    gap: 6px;
+    text-align: left;
+}
+
+.clip__img {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 10px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #0d0c14;
+}
+
+.clip__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 1s var(--ease);
+}
+
+.clip:hover .clip__img img {
+    transform: scale(1.04);
+}
+
+.clip__img::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px var(--case-line);
+    pointer-events: none;
+}
+
+.clip__img .bi {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: rgba(7, 7, 13, 0.7);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+    font-size: 1.5rem;
+    transform: translate(-50%, -50%);
+    transition: background 0.3s, transform 0.4s var(--ease);
+}
+
+.clip:hover .clip__img .bi {
+    background: var(--case);
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+.clip__img em {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(7, 7, 13, 0.78);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+}
+
+.clip strong {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.12rem;
+    line-height: 1.2;
+    transition: color 0.3s;
+}
+
+.clip:hover strong {
+    color: var(--case);
+}
+
+.clip small {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.case .shot {
+    background: #0d0c14;
+    box-shadow: inset 0 0 0 1px var(--case-line);
+}
+
+.case .shot::after {
+    background: linear-gradient(to top, rgba(7, 7, 13, 0.85), transparent 42%);
+}
+
+.case .shot img {
+    object-position: left top;
+}
+
+/* Os prints do Cantoria são bem largos (~2:1): o quadro principal segue essa proporção para não cortar a capa. */
+.case .shot--main {
+    aspect-ratio: 1913 / 935;
+}
+
+.case .shot--main img {
+    object-position: left center;
+}
+
+.case .shot--tall img,
+.case .shot--center img {
+    object-position: center top;
+}
+
+.case__features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    margin-top: clamp(64px, 8vw, 110px);
+    background: var(--line);
+    border-block: 1px solid var(--line);
+}
+
+.case .feature {
+    background: var(--bg);
+}
+
+.case .feature:hover {
+    background: var(--bg-2);
+}
+
+.case .feature i {
+    color: var(--case);
+}
+
+.case .feature p {
+    color: var(--muted);
+}
+
+.stack--case {
+    padding-block: clamp(32px, 4vw, 48px) 0;
+}
+
+.stack--case > span {
+    color: var(--case);
+}
+
+.stack--case li {
+    box-shadow: inset 0 0 0 1px var(--line-strong);
+    color: #c6cad3;
 }
 
 .project-list {
@@ -2157,9 +2479,18 @@ dialog[open] {
     }
 
     .game__features,
+    .case__features,
     .services__grid,
     .process ol {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .case__intro {
+        grid-template-columns: 1fr;
+    }
+
+    .case__text {
+        max-width: 720px;
     }
 
     .project__link {
@@ -2310,6 +2641,51 @@ dialog[open] {
         font-size: 0.78rem;
     }
 
+    /* Vídeos do Cantoria viram uma lista: capa à esquerda, texto à direita. */
+    .case__videos {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .clip {
+        grid-template-columns: minmax(0, 150px) minmax(0, 1fr);
+        column-gap: 16px;
+        row-gap: 4px;
+    }
+
+    .clip__img {
+        grid-row: span 2;
+        margin-bottom: 0;
+        border-radius: 10px;
+    }
+
+    .clip__img .bi {
+        width: 38px;
+        height: 38px;
+        font-size: 1.1rem;
+    }
+
+    .clip__img em {
+        right: 6px;
+        bottom: 6px;
+        font-size: 0.66rem;
+    }
+
+    .clip strong {
+        align-self: end;
+        font-size: 1rem;
+    }
+
+    .clip small {
+        font-size: 0.82rem;
+    }
+
+    .case__screen-label {
+        left: 10px;
+        bottom: 10px;
+        font-size: 0.75rem;
+    }
+
     .skills__grid,
     .contact__links {
         grid-template-columns: 1fr;
@@ -2379,9 +2755,19 @@ dialog[open] {
     }
 
     .game__features,
+    .case__features,
     .services__grid,
     .process ol {
         grid-template-columns: 1fr;
+    }
+
+    .clip {
+        grid-template-columns: minmax(0, 120px) minmax(0, 1fr);
+    }
+
+    .case__actions .btn {
+        flex: 1 1 auto;
+        justify-content: center;
     }
 
     .shots__hint {

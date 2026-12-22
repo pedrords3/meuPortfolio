@@ -28,6 +28,21 @@ Os originais em alta resolução ficam em `SemContexto Midias/` e `Cantoria Midi
 e não vão para o site. O site usa cópias em JPG reduzidas e vídeos recomprimidos (H.264, ~1,2–1,6 Mbps),
 porque o GitHub recusa arquivos acima de 100 MB.
 
+## Foco em clientes
+
+A página fala com o dono de pequena empresa, nesta ordem: topo (oferta + WhatsApp), Sobre (a apresentação),
+Trabalhos (Tecgebras em destaque, depois Agenda Clínica, Controle Financeiro, sistemas internos e Hextech),
+Serviços, Contato e, no fim, os projetos autorais (Sem Contexto e Cantoria) e Habilidades.
+
+**WhatsApp:** o número fica só em `WHATSAPP`, no topo de `assets/js/main.js`. Todo link com
+`data-whats="orcamento"` recebe o número e a mensagem pronta de `WHATS_MSG` (em PT ou EN, conforme o idioma).
+O `href` escrito no HTML é só o reserva para quando o JavaScript não roda. Os links ficam só no cabeçalho,
+no topo, no Contato, no rodapé e no botão fixo (`.whats-fab`), que aparece depois que o topo sai da tela.
+
+**O que não vai para o site:** `Corporativos Midias/` (no `.gitignore`, só na máquina) guarda os prints e
+vídeos dos sistemas internos. Eles mostram a marca e dados da empresa, então o portfólio só descreve esses
+projetos, sem imagem e sem o nome da empresa.
+
 ## Cantoria
 
 Vitrine no topo da seção Projetos (`#cantoria`): vídeo em loop, os três vídeos, as telas, recursos e stack.

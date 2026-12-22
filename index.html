@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pedro Rodrigues — Desenvolvedor Fullstack &amp; Game Dev</title>
-    <meta name="description" content="Pedro Rodrigues — desenvolvedor fullstack com mais de 7 anos de experiência. Sites, sistemas web e jogos, do layout ao deploy. Disponível para projetos freelance.">
+    <title>Pedro Rodrigues — Sites e sistemas para pequenas empresas</title>
+    <meta name="description" content="Sites e sistemas para pequenas empresas receberem mais contatos e perderem menos tempo com planilha. Mais de 7 anos de experiência. Orçamento grátis pelo WhatsApp.">
     <meta name="theme-color" content="#0a0b0e">
     <link rel="icon" type="image/png" href="assets/img/icon.png">
 
-    <meta property="og:title" content="Pedro Rodrigues — Desenvolvedor Fullstack &amp; Game Dev">
-    <meta property="og:description" content="Sites, sistemas web e jogos, do layout ao deploy. Disponível para projetos freelance.">
-    <meta property="og:image" content="https://pedrords3.github.io/meuPortfolio/assets/projetos/sem-contexto/telas/mesa-praia.jpg">
+    <meta property="og:title" content="Pedro Rodrigues — Sites e sistemas para pequenas empresas">
+    <meta property="og:description" content="Mais contatos, menos planilha. Sites, agendamento online e sistemas sob medida. Orçamento grátis pelo WhatsApp.">
+    <meta property="og:image" content="https://pedrords3.github.io/meuPortfolio/assets/projetos/tecgebras/baner.png">
     <meta property="og:type" content="website">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,15 +46,16 @@
 
         <nav class="nav" id="nav" aria-label="Principal">
             <a href="#sobre" data-en="About">Sobre</a>
-            <a href="#jogo" data-en="Game">Jogo</a>
-            <a href="#projetos" data-en="Work">Projetos</a>
+            <a href="#trabalhos" data-en="Work">Trabalhos</a>
             <a href="#servicos" data-en="Services">Serviços</a>
-            <a href="#habilidades" data-en="Skills">Habilidades</a>
             <a href="#contato" data-en="Contact">Contato</a>
+            <a href="#jogo" data-en="Side projects">Autorais</a>
         </nav>
 
         <div class="header-actions">
-            <span class="status"><i></i><span data-en="Open for freelance">Disponível para freelance</span></span>
+            <a class="header-whats" data-whats="orcamento" href="https://wa.me/5511972990065" target="_blank" rel="noopener">
+                <i class="bi bi-whatsapp"></i><span data-en="Get a quote">Pedir orçamento</span>
+            </a>
             <button class="lang-toggle" type="button" aria-label="Mudar idioma / Change language">
                 <span class="is-active" data-lang="pt">PT</span><span data-lang="en">EN</span>
             </button>
@@ -71,13 +72,13 @@
             <div class="hero__grid" aria-hidden="true"></div>
 
             <div class="hero__top">
-                <p class="eyebrow hero-fade" data-en="Fullstack developer / Game dev">Desenvolvedor fullstack / Game dev</p>
-                <p class="eyebrow hero-fade">Brasil — 2026</p>
+                <p class="eyebrow hero-fade" data-en="Pedro Rodrigues · web developer">Pedro Rodrigues · desenvolvedor web</p>
+                <p class="eyebrow hero-fade hero__status"><i></i><span data-en="Taking new projects">Agenda aberta para novos projetos</span></p>
             </div>
 
             <h1 class="hero__title" id="hero-title">
-                <span class="line"><span class="split">Pedro</span></span>
-                <span class="line line--outline"><span class="split">Rodrigues</span></span>
+                <span class="line"><span class="split" data-en="More leads,">Mais contatos,</span></span>
+                <span class="line line--outline"><span class="split" data-en="less spreadsheet.">menos planilha.</span></span>
             </h1>
 
             <figure class="hero__portrait hero-fade" data-parallax="40">
@@ -86,10 +87,11 @@
             </figure>
 
             <div class="hero__bottom">
-                <p class="hero__lead hero-fade" data-en="I build websites, web systems and games from layout to deploy. Front-end with attention to detail, back-end that holds up in production.">Desenvolvo sites, sistemas web e jogos, do layout ao deploy. Front-end com atenção aos detalhes, back-end que aguenta produção.</p>
+                <p class="hero__lead hero-fade" data-en="<strong>Websites and systems that help small businesses get more leads and spend less time on spreadsheets.</strong> You talk straight to me, from the quote to the support after launch."><strong>Sites e sistemas para pequenas empresas receberem mais contatos e perderem menos tempo com planilha.</strong> Você fala direto comigo, do orçamento ao suporte depois da entrega.</p>
                 <div class="hero__ctas hero-fade">
-                    <a class="btn btn--accent" href="#contato"><span data-en="Let's talk">Vamos conversar</span><i class="bi bi-arrow-down-right"></i></a>
-                    <a class="btn btn--ghost" href="#projetos"><span data-en="View work">Ver projetos</span></a>
+                    <a class="btn btn--whats" data-whats="orcamento" href="https://wa.me/5511972990065" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i><span data-en="Get a quote on WhatsApp">Pedir orçamento no WhatsApp</span></a>
+                    <a class="btn btn--ghost" href="#trabalhos"><span data-en="See my work">Ver trabalhos</span></a>
+                    <p class="hero__note" data-en="Free quote, no strings attached.">Orçamento grátis e sem compromisso.</p>
                 </div>
             </div>
         </section>
@@ -97,7 +99,7 @@
         <!-- Ticker -->
         <div class="ticker" aria-hidden="true">
             <div class="ticker__track">
-                <span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>React</span><b>✦</b><span>Node.js</span><b>✦</b><span>Unity</span><b>✦</b><span>C#</span><b>✦</b><span>TypeScript</span><b>✦</b><span>MySQL</span><b>✦</b><span>WebSocket</span><b>✦</b><span>Python</span><b>✦</b>
+                <span data-en="Business websites">Sites institucionais</span><b>✦</b><span>Landing pages</span><b>✦</b><span data-en="Online booking">Agendamento online</span><b>✦</b><span data-en="Financial control">Controle financeiro</span><b>✦</b><span data-en="Dashboards &amp; reports">Painéis e relatórios</span><b>✦</b><span data-en="Custom systems">Sistemas sob medida</span><b>✦</b><span data-en="WhatsApp button">Botão de WhatsApp</span><b>✦</b><span data-en="Maintenance">Manutenção</span><b>✦</b>
             </div>
         </div>
 
@@ -108,21 +110,21 @@
                 <h2 id="about-title" data-en="About">Sobre</h2>
             </div>
 
-            <p class="statement" data-words data-en="I'm Pedro, a fullstack developer with 7+ years of experience. I turn ideas into websites, systems and games that are ready to use, from the first layout to the deploy.">Sou o Pedro, desenvolvedor fullstack com mais de 7 anos de experiência. Transformo ideias em sites, sistemas e jogos prontos para uso, do primeiro layout ao deploy.</p>
+            <p class="statement" data-words data-en="I'm Pedro, a web developer with 7+ years of experience. I've built business websites, online booking, financial control and more than 10 internal systems for a healthcare company. Here's some of that work.">Sou o Pedro, desenvolvedor web com mais de 7 anos de experiência. Já fiz sites institucionais, agendamento online, controle financeiro e mais de 10 sistemas internos para uma empresa da área da saúde. Veja alguns desses trabalhos.</p>
 
             <div class="about__grid">
                 <div class="about__bio reveal">
-                    <p data-en="I started in web development over 7 years ago and have built everything from institutional websites to internal systems since then: an automation dashboard for healthcare, clinic appointment booking, financial control and corporate tools used every day by businesses.">Comecei no desenvolvimento web há mais de 7 anos e, desde então, construí de sites institucionais a sistemas internos: dashboard de automação para a área da saúde, agendamento de consultas, controle financeiro e ferramentas corporativas usadas no dia a dia de empresas.</p>
-                    <p data-en="I like owning the whole product: understanding the problem, designing the interface, writing the back-end, modeling the database and shipping it. <em>Sem Contexto</em> came from that: a multiplayer game I built on my own, from the 3D characters to the server.">Gosto de cuidar do produto inteiro: entender o problema, desenhar a interface, escrever o back-end, modelar o banco e colocar no ar. O <em>Sem Contexto</em> nasceu dessa vontade: um jogo multiplayer que fiz sozinho, dos personagens 3D ao servidor.</p>
-                    <p data-en="I'm currently going deeper into application security and taking on freelance projects. I'm also open to opportunities with Brazilian and international teams.">Hoje estou me aprofundando em segurança de aplicações e aceito projetos freelance. Também estou aberto a oportunidades com times nacionais e internacionais.</p>
+                    <p data-en="I started in web development over 7 years ago and have built everything from institutional websites to internal systems since then: automations, reports and records for healthcare, clinic appointment booking, financial control and tools businesses use every day.">Comecei no desenvolvimento web há mais de 7 anos e, desde então, construí de sites institucionais a sistemas internos: automações, relatórios e cadastros para a área da saúde, agendamento de consultas, controle financeiro e ferramentas usadas no dia a dia de empresas.</p>
+                    <p data-en="I take care of the whole project: I understand the problem, design the screens, write the code, set up the database and put it online. You don't need to hire a designer, a programmer and someone for hosting separately.">Cuido do projeto inteiro: entendo o problema, desenho as telas, programo, monto o banco de dados e coloco no ar. Você não precisa contratar designer, programador e alguém para a hospedagem separadamente.</p>
+                    <p data-en="I'm also going deeper into application security, so login, data and forms get the care they deserve.">Também estou me aprofundando em segurança de aplicações, para que login, dados e formulários recebam o cuidado que merecem.</p>
                 </div>
 
                 <dl class="about__facts reveal">
-                    <div><dt data-en="Based in">Base</dt><dd data-en="Brazil · remote work">Brasil · trabalho remoto</dd></div>
-                    <div><dt data-en="Focus">Foco</dt><dd data-en="Fullstack web and games">Web fullstack e jogos</dd></div>
+                    <div><dt data-en="Based in">Base</dt><dd data-en="Brazil · I work remotely anywhere">Brasil · atendo remoto, qualquer cidade</dd></div>
+                    <div><dt data-en="Focus">Foco</dt><dd data-en="Websites and systems for small businesses">Sites e sistemas para pequenas empresas</dd></div>
+                    <div><dt data-en="Contact">Atendimento</dt><dd data-en="Straight with me, on WhatsApp">Direto comigo, pelo WhatsApp</dd></div>
                     <div><dt data-en="Languages">Idiomas</dt><dd data-en="Portuguese and English">Português e inglês</dd></div>
-                    <div><dt data-en="Studying">Estudando</dt><dd data-en="Application security">Segurança de aplicações</dd></div>
-                    <div><dt data-en="Open to">Disponível para</dt><dd data-en="Freelance projects and job offers">Projetos freelance</dd></div>
+                    <div><dt data-en="Open to">Disponível para</dt><dd data-en="New projects">Novos projetos</dd></div>
                 </dl>
             </div>
 
@@ -136,25 +138,171 @@
                     <span data-en="featured projects">projetos em destaque</span>
                 </div>
                 <div class="stat reveal">
-                    <strong><span data-counter="12">0</span></strong>
-                    <span data-en="3D characters created">personagens 3D criados</span>
-                </div>
-                <div class="stat reveal">
-                    <strong><span data-counter="2">0</span></strong>
-                    <span data-en="versions of my game released">versões do meu jogo publicadas</span>
+                    <strong><span data-counter="10">0</span>+</strong>
+                    <span data-en="internal systems for healthcare">sistemas internos para a área da saúde</span>
                 </div>
             </div>
         </section>
 
-        <!-- Jogo em destaque -->
+        <!-- Trabalhos: o que já fiz para empresas, logo depois da apresentação -->
+        <section class="work section" id="trabalhos" aria-labelledby="work-title">
+            <div class="section-label">
+                <span>02</span>
+                <h2 id="work-title" data-en="Work">Trabalhos</h2>
+            </div>
+
+            <div class="services__intro reveal">
+                <h3 class="services__title" data-en="Projects for<br><em>real businesses.</em>">Projetos para<br><em>empresas reais.</em></h3>
+                <p data-en="Websites already online and systems ready to use. Open the website or the demo and see how it works in practice.">Sites no ar e sistemas prontos para usar. Abra o site ou a demonstração e veja como funciona na prática.</p>
+            </div>
+
+            <!-- Destaque: site de cliente no ar -->
+            <article class="client reveal">
+                <a class="client__shot" href="https://www.tecgebras.com.br/" target="_blank" rel="noopener" data-cursor="Visitar">
+                    <img src="assets/projetos/tecgebras/baner.png" alt="Página inicial do site da Tecgebras: venda e manutenção de grupos geradores" loading="lazy" width="1903" height="631">
+                    <span class="client__live"><i></i><span data-en="Live website">Site no ar</span></span>
+                </a>
+                <div class="client__body">
+                    <div class="client__main">
+                        <p class="eyebrow eyebrow--accent" data-en="Client · institutional website">Cliente · site institucional</p>
+                        <h3 class="client__name">Tecgebras Geradores</h3>
+                        <p class="client__desc" data-en="Website for a company that sells and services power generators. Visitors see the services and the work gallery, find the address and message the company on WhatsApp with one tap.">Site para uma empresa de venda e manutenção de grupos geradores. O visitante conhece os serviços e as obras, encontra o endereço e chama a empresa no WhatsApp com um toque.</p>
+                    </div>
+                    <div class="client__side">
+                        <ul class="client__facts">
+                            <li><i class="bi bi-whatsapp"></i><span data-en="WhatsApp button with a ready-made message">Botão de WhatsApp com mensagem pronta</span></li>
+                            <li><i class="bi bi-images"></i><span data-en="Work gallery with filters">Galeria de obras com filtros</span></li>
+                            <li><i class="bi bi-phone"></i><span data-en="Works on phones and computers">Funciona no celular e no computador</span></li>
+                        </ul>
+                        <div class="client__foot">
+                            <a class="btn btn--accent" href="https://www.tecgebras.com.br/" target="_blank" rel="noopener"><span data-en="Visit the website">Visitar o site</span><i class="bi bi-arrow-up-right"></i></a>
+                            <span class="project__tags">HTML · CSS · Bootstrap · PHP</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <ul class="project-list">
+                <li class="project reveal" data-preview="assets/projetos/agendaClinica/baner.png">
+                    <button class="project__link view-media-btn" type="button" data-project="agendaClinica" data-project-name="Agenda Clínica" data-cursor="Assistir">
+                        <span class="project__index">02</span>
+                        <span class="project__name" data-en="Clinic Scheduler">Agenda Clínica</span>
+                        <span class="project__desc" data-en="A system for clinics to manage appointment booking without paper or spreadsheets, with login and a database behind it.">Sistema para a clínica organizar o agendamento de consultas sem papel nem planilha, com login e banco de dados.</span>
+                        <span class="project__tags">PHP · MySQL · JS · Bootstrap</span>
+                        <span class="project__action"><span data-en="Watch video">Ver vídeo</span> <i class="bi bi-play-circle"></i></span>
+                    </button>
+                    <img class="project__thumb" src="assets/projetos/agendaClinica/baner.png" alt="" loading="lazy">
+                </li>
+                <li class="project reveal" data-preview="assets/projetos/controleFinanceiro/baner.png?v=2">
+                    <a class="project__link" href="https://pedrords3.github.io/financa-simples/" target="_blank" rel="noopener" data-cursor="Abrir">
+                        <span class="project__index">03</span>
+                        <span class="project__name" data-en="Finance Control">Controle Financeiro</span>
+                        <span class="project__desc" data-en="Income, expenses, fixed bills and goals in one place, with a monthly summary and charts. Replaces the spreadsheet.">Receitas, despesas, contas fixas e metas num lugar só, com resumo do mês e gráficos. Substitui a planilha.</span>
+                        <span class="project__tags">HTML · CSS · Bootstrap · JS</span>
+                        <span class="project__action"><span data-en="Try it online">Testar online</span> <i class="bi bi-arrow-up-right"></i></span>
+                    </a>
+                    <img class="project__thumb" src="assets/projetos/controleFinanceiro/baner.png?v=2" alt="" loading="lazy">
+                </li>
+                <li class="project reveal">
+                    <div class="project__link project__link--static">
+                        <span class="project__index">04</span>
+                        <span class="project__name" data-en="Internal systems">Sistemas internos</span>
+                        <span class="project__desc" data-en="10+ systems built for a healthcare company: automation, reports, records and data updates used by the team every day.">Mais de 10 sistemas desenvolvidos para uma empresa da área da saúde: automações, relatórios, cadastros e alterações de dados usados pela equipe no dia a dia.</span>
+                        <span class="project__tags">React · Python · PHP · JS</span>
+                        <span class="project__action project__action--muted"><span data-en="Confidential">Uso interno</span> <i class="bi bi-lock"></i></span>
+                    </div>
+                </li>
+                <li class="project reveal" data-preview="assets/projetos/hextech/baner.png">
+                    <button class="project__link view-media-btn" type="button" data-project="hextech" data-project-name="Hextech Solutions" data-cursor="Assistir">
+                        <span class="project__index">05</span>
+                        <span class="project__name">Hextech Solutions</span>
+                        <span class="project__desc" data-en="Institutional website for my company, focused on services and contact.">Site institucional da minha empresa, com foco em serviços e contato.</span>
+                        <span class="project__tags">HTML · CSS · Bootstrap · JS · PHP</span>
+                        <span class="project__action"><span data-en="Watch video">Ver vídeo</span> <i class="bi bi-play-circle"></i></span>
+                    </button>
+                    <img class="project__thumb" src="assets/projetos/hextech/baner.png" alt="" loading="lazy">
+                </li>
+            </ul>
+        </section>
+
+        <!-- Serviços -->
+        <section class="services section" id="servicos" aria-labelledby="services-title">
+            <div class="section-label">
+                <span>03</span>
+                <h2 id="services-title" data-en="Services">Serviços</h2>
+            </div>
+
+            <div class="services__intro reveal">
+                <h3 class="services__title" data-en="What does your<br><em>business need?</em>">Do que a sua<br><em>empresa precisa?</em></h3>
+                <p data-en="You talk straight to me, from the first message to the support after launch. Scope, deadline and price in writing, and code that can be maintained later.">Você fala direto comigo, da primeira mensagem ao suporte depois da entrega. Escopo, prazo e valor por escrito, e código que dá para manter depois.</p>
+            </div>
+
+            <div class="services__grid">
+                <article class="service reveal">
+                    <i class="bi bi-window"></i>
+                    <h4 data-en="Websites &amp; landing pages">Sites e landing pages</h4>
+                    <p data-en="A website that works on phones, is ready for Google and takes the visitor straight to your WhatsApp.">Um site que funciona no celular, está pronto para o Google e leva o visitante direto para o seu WhatsApp.</p>
+                </article>
+                <article class="service reveal">
+                    <i class="bi bi-calendar-check"></i>
+                    <h4 data-en="Custom systems">Sistemas sob medida</h4>
+                    <p data-en="Online booking, financial control, records and reports: swap the spreadsheet for a system with login, built around how your business works.">Agendamento online, controle financeiro, cadastros e relatórios: troque a planilha por um sistema com login, feito para a rotina da sua empresa.</p>
+                </article>
+                <article class="service reveal">
+                    <i class="bi bi-tools"></i>
+                    <h4 data-en="Maintenance &amp; improvements">Manutenção e melhorias</h4>
+                    <p data-en="Already have a website or system? I fix bugs, add features and make it faster and safer.">Já tem um site ou sistema? Corrijo erros, adiciono funções e deixo mais rápido e mais seguro.</p>
+                </article>
+                <article class="service reveal">
+                    <i class="bi bi-cloud-check"></i>
+                    <h4 data-en="Domain, hosting &amp; support">Domínio, hospedagem e suporte</h4>
+                    <p data-en="I put the project online, set up the domain and hosting, and stay around for adjustments after launch.">Coloco o projeto no ar, configuro domínio e hospedagem e continuo por perto para ajustes depois da entrega.</p>
+                </article>
+            </div>
+
+            <div class="process reveal">
+                <p class="eyebrow" data-en="How it works">Como funciona</p>
+                <ol>
+                    <li><span>01</span><strong data-en="Conversation">Conversa</strong><p data-en="You tell me on WhatsApp what you need. No jargon, no commitment.">Você me conta pelo WhatsApp o que precisa. Sem termos técnicos e sem compromisso.</p></li>
+                    <li><span>02</span><strong data-en="Proposal">Proposta</strong><p data-en="Scope, deadline and price agreed in writing, with no surprises.">Escopo, prazo e valor combinados por escrito, sem surpresas.</p></li>
+                    <li><span>03</span><strong data-en="Development">Desenvolvimento</strong><p data-en="Deliveries in stages, so you follow the progress and give feedback along the way.">Entregas por etapas, para você acompanhar a evolução e opinar no caminho.</p></li>
+                    <li><span>04</span><strong data-en="Launch &amp; support">Entrega e suporte</strong><p data-en="Deploy, a quick handover and support after the project goes live.">Publicação, explicação de como usar e suporte depois que o projeto entra no ar.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="contact" id="contato" aria-labelledby="contact-title">
+            <div class="contact__inner section">
+                <p class="eyebrow" data-en="04 / Contact">04 / Contato</p>
+                <h2 class="contact__title" id="contact-title" data-en="Let's build<br><em>something.</em>">Vamos criar<br><em>algo juntos.</em></h2>
+                <p class="contact__lead" data-en="Message me on WhatsApp and tell me what your business needs. I'll reply with a clear proposal: scope, deadline and price, no strings attached.">Me chama no WhatsApp e conta o que a sua empresa precisa. Respondo com uma proposta clara: escopo, prazo e valor, sem compromisso.</p>
+
+                <div class="contact__links">
+                    <a class="is-primary" data-whats="orcamento" href="https://wa.me/5511972990065" target="_blank" rel="noopener" data-cursor="Conversar">
+                        <i class="bi bi-whatsapp"></i><span>WhatsApp</span><small>(11) 97299-0065</small><i class="bi bi-arrow-up-right"></i>
+                    </a>
+                    <a href="mailto:pedro.rds3@gmail.com?subject=Or%C3%A7amento%20pelo%20portf%C3%B3lio" data-cursor="Abrir">
+                        <i class="bi bi-envelope"></i><span>E-mail</span><small>pedro.rds3@gmail.com</small><i class="bi bi-arrow-up-right"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pedro-rodrigues-059901126/" target="_blank" rel="noopener" data-cursor="Abrir">
+                        <i class="bi bi-linkedin"></i><span>LinkedIn</span><small>Pedro Rodrigues</small><i class="bi bi-arrow-up-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos autorais: o jogo e o karaokê, feitos por conta própria -->
         <section class="game" id="jogo" aria-labelledby="game-title">
             <div class="game__glow" aria-hidden="true"></div>
 
             <div class="game__head section">
                 <div class="section-label">
-                    <span>02</span>
-                    <h2 data-en="Featured project">Projeto em destaque</h2>
+                    <span>05</span>
+                    <h2 data-en="Side projects">Projetos autorais</h2>
                 </div>
+
+                <p class="lab__intro reveal" data-en="Outside client work, I build my own projects to go beyond the basics: an online multiplayer game and a karaoke that runs in the browser. Everything here was made by me, from the idea to the launch.">Fora dos trabalhos para clientes, crio meus próprios projetos para ir além do básico: um jogo multiplayer online e um karaokê que roda no navegador. Tudo aqui foi feito por mim, da ideia à publicação.</p>
 
                 <div class="game__intro">
                     <div class="game__title-wrap reveal">
@@ -260,13 +408,8 @@
             </div>
         </section>
 
-        <!-- Projetos -->
-        <section class="projects section" id="projetos" aria-labelledby="projects-title">
-            <div class="section-label">
-                <span>03</span>
-                <h2 id="projects-title" data-en="Selected work">Projetos</h2>
-            </div>
-
+        <!-- Cantoria (karaokê), o segundo projeto autoral -->
+        <section class="projects section" aria-label="Cantoria">
             <!-- Cantoria (karaokê) -->
             <article class="case" id="cantoria" aria-labelledby="case-title">
                 <div class="case__head reveal">
@@ -394,59 +537,6 @@
                 </div>
             </article>
 
-            <ul class="project-list">
-                <li class="project reveal" data-preview="assets/projetos/hextech/baner.png">
-                    <button class="project__link view-media-btn" type="button" data-project="hextech" data-project-name="Hextech Solutions" data-cursor="Ver">
-                        <span class="project__index">01</span>
-                        <span class="project__name">Hextech Solutions</span>
-                        <span class="project__desc" data-en="Institutional website for my company, focused on services and contact.">Site institucional da minha empresa, com foco em serviços e contato.</span>
-                        <span class="project__tags">HTML · CSS · Bootstrap · JS · PHP</span>
-                        <span class="project__action"><span data-en="Media">Mídias</span> <i class="bi bi-play-circle"></i></span>
-                    </button>
-                    <img class="project__thumb" src="assets/projetos/hextech/baner.png" alt="" loading="lazy">
-                </li>
-                <li class="project reveal" data-preview="assets/projetos/tecgebras/baner.png">
-                    <a class="project__link" href="https://www.tecgebras.com.br/" target="_blank" rel="noopener" data-cursor="Visitar">
-                        <span class="project__index">02</span>
-                        <span class="project__name">Tecgebras Geradores</span>
-                        <span class="project__desc" data-en="Modern institutional website presenting the company's services and contact.">Site institucional moderno com foco na apresentação dos serviços e contato da empresa.</span>
-                        <span class="project__tags">HTML · CSS · Bootstrap · PHP</span>
-                        <span class="project__action"><span data-en="Visit">Visitar</span> <i class="bi bi-arrow-up-right"></i></span>
-                    </a>
-                    <img class="project__thumb" src="assets/projetos/tecgebras/baner.png" alt="" loading="lazy">
-                </li>
-                <li class="project reveal" data-preview="assets/projetos/controleFinanceiro/baner.png?v=2">
-                    <a class="project__link" href="https://pedrords3.github.io/financa-simples/" target="_blank" rel="noopener" data-cursor="Abrir">
-                        <span class="project__index">03</span>
-                        <span class="project__name" data-en="Finance Control">Controle Financeiro</span>
-                        <span class="project__desc" data-en="Web app to manage personal and business finances.">Aplicação para controlar finanças pessoais e empresariais.</span>
-                        <span class="project__tags">HTML · CSS · Bootstrap · JS</span>
-                        <span class="project__action"><span data-en="Open">Abrir</span> <i class="bi bi-arrow-up-right"></i></span>
-                    </a>
-                    <img class="project__thumb" src="assets/projetos/controleFinanceiro/baner.png?v=2" alt="" loading="lazy">
-                </li>
-                <li class="project reveal" data-preview="assets/projetos/agendaClinica/baner.png">
-                    <button class="project__link view-media-btn" type="button" data-project="agendaClinica" data-project-name="Agenda Clínica" data-cursor="Ver">
-                        <span class="project__index">04</span>
-                        <span class="project__name" data-en="Clinic Scheduler">Agenda Clínica</span>
-                        <span class="project__desc" data-en="System for booking clinic appointments.">Sistema para agendamento de consultas clínicas.</span>
-                        <span class="project__tags">HTML · CSS · Bootstrap · JS · PHP · MySQL</span>
-                        <span class="project__action"><span data-en="Media">Mídias</span> <i class="bi bi-play-circle"></i></span>
-                    </button>
-                    <img class="project__thumb" src="assets/projetos/agendaClinica/baner.png" alt="" loading="lazy">
-                </li>
-                <li class="project reveal" data-preview="assets/projetos/corporativos/baner.png">
-                    <button class="project__link view-media-btn" type="button" data-project="corporativos" data-project-name="Projetos Corporativos" data-cursor="Ver">
-                        <span class="project__index">05</span>
-                        <span class="project__name" data-en="Corporate Projects">Projetos Corporativos</span>
-                        <span class="project__desc" data-en="Internal systems: a healthcare automation dashboard and an email signature generator.">Sistemas internos: dashboard de automação para saúde e gerador de assinaturas de e-mail.</span>
-                        <span class="project__tags">React · Python · PHP · JS · JSON</span>
-                        <span class="project__action"><span data-en="Media">Mídias</span> <i class="bi bi-images"></i></span>
-                    </button>
-                    <img class="project__thumb" src="assets/projetos/corporativos/baner.png" alt="" loading="lazy">
-                </li>
-            </ul>
-
             <a class="more-link reveal" href="https://github.com/pedrords3" target="_blank" rel="noopener">
                 <i class="bi bi-github"></i>
                 <span data-en="More projects on GitHub">Mais projetos no GitHub</span>
@@ -454,56 +544,10 @@
             </a>
         </section>
 
-        <!-- Serviços -->
-        <section class="services section" id="servicos" aria-labelledby="services-title">
-            <div class="section-label">
-                <span>04</span>
-                <h2 id="services-title" data-en="Services">Serviços</h2>
-            </div>
-
-            <div class="services__intro reveal">
-                <h3 class="services__title" data-en="Need to get a project<br><em>off the ground?</em>">Precisa tirar um projeto<br><em>do papel?</em></h3>
-                <p data-en="I take on freelance projects from start to finish, or join your team for a specific part. Clear communication, honest deadlines and code you can maintain later.">Atendo projetos freelance do início ao fim, ou entro no seu time para uma parte específica. Comunicação clara, prazos honestos e código que dá para manter depois.</p>
-            </div>
-
-            <div class="services__grid">
-                <article class="service reveal">
-                    <i class="bi bi-window"></i>
-                    <h4 data-en="Websites &amp; landing pages">Sites e landing pages</h4>
-                    <p data-en="Institutional websites and landing pages that are fast, responsive, SEO-ready and easy to update.">Sites institucionais e páginas de venda rápidos, responsivos, prontos para o Google e fáceis de atualizar.</p>
-                </article>
-                <article class="service reveal">
-                    <i class="bi bi-grid-1x2"></i>
-                    <h4 data-en="Custom web systems">Sistemas web sob medida</h4>
-                    <p data-en="Dashboards, scheduling, financial control and internal tools, with login, database and the business rules your company needs.">Painéis, agendamentos, controle financeiro e ferramentas internas, com login, banco de dados e as regras de negócio da sua empresa.</p>
-                </article>
-                <article class="service reveal">
-                    <i class="bi bi-broadcast"></i>
-                    <h4 data-en="Real-time apps &amp; games">Apps em tempo real e jogos</h4>
-                    <p data-en="Multiplayer, chat, live notifications and WebSocket integrations, from the server to the interface.">Multiplayer, chat, notificações ao vivo e integrações via WebSocket, do servidor à interface.</p>
-                </article>
-                <article class="service reveal">
-                    <i class="bi bi-tools"></i>
-                    <h4 data-en="Maintenance &amp; improvements">Manutenção e melhorias</h4>
-                    <p data-en="New features, bug fixes, performance and security improvements on a project you already have.">Novas funcionalidades, correção de bugs, desempenho e segurança em um projeto que você já tem.</p>
-                </article>
-            </div>
-
-            <div class="process reveal">
-                <p class="eyebrow" data-en="How I work">Como trabalho</p>
-                <ol>
-                    <li><span>01</span><strong data-en="Conversation">Conversa</strong><p data-en="We talk about the goal, the audience and what the project really needs.">Entendemos o objetivo, o público e o que o projeto realmente precisa.</p></li>
-                    <li><span>02</span><strong data-en="Proposal">Proposta</strong><p data-en="Scope, deadline and price agreed in writing, with no surprises.">Escopo, prazo e valor combinados por escrito, sem surpresas.</p></li>
-                    <li><span>03</span><strong data-en="Development">Desenvolvimento</strong><p data-en="Deliveries in stages, so you follow the progress and give feedback along the way.">Entregas por etapas, para você acompanhar a evolução e opinar no caminho.</p></li>
-                    <li><span>04</span><strong data-en="Launch &amp; support">Entrega e suporte</strong><p data-en="Deploy, a quick handover and support after the project goes live.">Publicação, explicação de como usar e suporte depois que o projeto entra no ar.</p></li>
-                </ol>
-            </div>
-        </section>
-
         <!-- Habilidades -->
         <section class="skills section" id="habilidades" aria-labelledby="skills-title">
             <div class="section-label">
-                <span>05</span>
+                <span>06</span>
                 <h2 id="skills-title" data-en="Skills">Habilidades</h2>
             </div>
 
@@ -528,24 +572,6 @@
                 </article>
             </div>
         </section>
-
-        <!-- Contato -->
-        <section class="contact" id="contato" aria-labelledby="contact-title">
-            <div class="contact__inner section">
-                <p class="eyebrow" data-en="06 / Contact">06 / Contato</p>
-                <h2 class="contact__title" id="contact-title" data-en="Let's build<br><em>something.</em>">Vamos criar<br><em>algo juntos.</em></h2>
-                <p class="contact__lead" data-en="Have a project in mind, need a freelancer or want to talk about a job? Send me a message on LinkedIn and I'll get back to you.">Tem um projeto em mente, precisa de um freelancer ou quer conversar sobre uma vaga? Me chama no LinkedIn que eu respondo.</p>
-
-                <div class="contact__links">
-                    <a href="https://www.linkedin.com/in/pedro-rodrigues-059901126/" target="_blank" rel="noopener" data-cursor="Abrir">
-                        <i class="bi bi-linkedin"></i><span>LinkedIn</span><small>Pedro Rodrigues</small><i class="bi bi-arrow-up-right"></i>
-                    </a>
-                    <a href="https://github.com/pedrords3" target="_blank" rel="noopener" data-cursor="Abrir">
-                        <i class="bi bi-github"></i><span>GitHub</span><small>github.com/pedrords3</small><i class="bi bi-arrow-up-right"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- Rodapé com a música (discreta) -->
@@ -566,9 +592,16 @@
 
         <div class="footer__bottom">
             <p data-en="© 2026 Pedro Rodrigues. All rights reserved.">© 2026 Pedro Rodrigues. Todos os direitos reservados.</p>
+            <a class="footer__contact" data-whats="orcamento" href="https://wa.me/5511972990065" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> (11) 97299-0065</a>
+            <a class="footer__contact" href="mailto:pedro.rds3@gmail.com"><i class="bi bi-envelope"></i> pedro.rds3@gmail.com</a>
             <a href="#inicio" class="to-top"><span data-en="Back to top">Voltar ao topo</span> <i class="bi bi-arrow-up"></i></a>
         </div>
     </footer>
+
+    <!-- WhatsApp fixo: aparece depois do topo, em qualquer tela -->
+    <a class="whats-fab" data-whats="orcamento" href="https://wa.me/5511972990065" target="_blank" rel="noopener">
+        <i class="bi bi-whatsapp"></i><span data-en="Get a quote">Orçamento</span>
+    </a>
 
     <!-- Modal de mídias -->
     <dialog class="media-dialog" id="mediaDialog" aria-labelledby="mediaDialogTitle">

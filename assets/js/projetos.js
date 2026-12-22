@@ -161,26 +161,6 @@ const projectMedia = {
             path: CANTORIA + 'telas/nova-musica.jpg'
         }
     ],
-    corporativos: [
-        {
-            type: 'image',
-            title: { pt: 'Tech Health', en: 'Tech Health' },
-            description: { pt: 'Sistema de automação para saúde.', en: 'Healthcare automation system.' },
-            path: 'assets/projetos/corporativos/TechHealth/Dashboard.png'
-        },
-        {
-            type: 'image',
-            title: { pt: 'Assinatura de e-mail — Tela principal', en: 'Email signature — Main screen' },
-            description: { pt: 'Interface principal do sistema de geração de assinaturas de e-mail.', en: 'Main interface of the email signature generator.' },
-            path: 'assets/projetos/corporativos/Assinatura/Assinatura.png'
-        },
-        {
-            type: 'image',
-            title: { pt: 'Assinatura de e-mail — Visualização', en: 'Email signature — Preview' },
-            description: { pt: 'Visualização da assinatura gerada.', en: 'Preview of the generated signature.' },
-            path: 'assets/projetos/corporativos/Assinatura/AssinaturaView.png'
-        }
-    ],
     agendaClinica: [
         {
             type: 'video',

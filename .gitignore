@@ -2,3 +2,5 @@
 SemContexto Midias/
 # Originais das mídias do Cantoria (o site usa as cópias otimizadas em assets/projetos/karaoke)
 Cantoria Midias/
+# Mídias que não podem ir para o site: prints internos da empresa (marca e dados do cliente)
+Corporativos Midias/

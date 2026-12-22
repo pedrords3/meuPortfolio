@@ -14,7 +14,13 @@ const state = {
 
 const dom = {};
 
-const CURSOR_EN = { Jogar: 'Play', Baixar: 'Download', Ver: 'View', Visitar: 'Visit', Abrir: 'Open', Assistir: 'Watch' };
+const CURSOR_EN = { Jogar: 'Play', Baixar: 'Download', Ver: 'View', Visitar: 'Visit', Abrir: 'Open', Assistir: 'Watch', Conversar: 'Chat' };
+
+// Todos os botões de WhatsApp usam este número. data-whats="<chave>" escolhe a mensagem pronta.
+const WHATSAPP = '5511972990065';
+const WHATS_MSG = {
+    orcamento: { pt: 'Olá, Pedro! Vi seu portfólio e quero um orçamento.', en: "Hi Pedro! I saw your portfolio and I'd like a quote." }
+};
 
 const UI_TEXT = {
     pt: { media: 'Mídias', video: 'Vídeo', image: 'Imagem', play: 'Tocar Four Years On', pause: 'Pausar Four Years On', items: n => `${n} mídia${n === 1 ? '' : 's'}` },
@@ -66,9 +72,11 @@ function setLanguage(lang) {
     });
     storage('set', 'lang', lang);
 
+    splitChars();
     splitWords();
     updateStatement();
     updateTrackLabel();
+    updateWhatsLinks();
     if (dom.mediaDialog.open) renderMedia();
 }
 
@@ -105,13 +113,27 @@ function initIntro() {
 
 /* ---------- texto animado ---------- */
 
+// Cada palavra fica num bloco que não quebra, para a frase poder pular de linha entre palavras no celular.
+// Roda de novo quando o idioma muda (lê o textContent, então repetir não duplica nada).
 function splitChars() {
     document.querySelectorAll('.split').forEach(el => {
-        const text = el.textContent;
+        const text = el.textContent.trim();
+        let i = 0;
         el.setAttribute('aria-label', text);
-        el.innerHTML = [...text].map((char, i) =>
-            `<span class="split-char" aria-hidden="true" style="--i:${i}">${char}</span>`
-        ).join('');
+        el.innerHTML = text.split(/\s+/).map(word =>
+            `<span class="split-word" aria-hidden="true">${[...word].map(char =>
+                `<span class="split-char" style="--i:${i++}">${char}</span>`
+            ).join('')}</span>`
+        ).join(' ');
+    });
+}
+
+/* ---------- WhatsApp ---------- */
+
+function updateWhatsLinks() {
+    document.querySelectorAll('[data-whats]').forEach(link => {
+        const message = WHATS_MSG[link.dataset.whats] || WHATS_MSG.orcamento;
+        link.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t(message))}`;
     });
 }
 
@@ -209,6 +231,8 @@ function updateHeader() {
     dom.header.classList.toggle('is-scrolled', y > 40);
     const goingDown = y > state.lastScrollY && y > 300;
     dom.header.classList.toggle('is-hidden', goingDown && !document.body.classList.contains('menu-open'));
+    // O botão fixo de WhatsApp aparece depois que o topo (que já tem o botão) sai da tela.
+    document.body.classList.toggle('show-fab', y > window.innerHeight * 0.6);
     state.lastScrollY = y;
 
     let current = '';
@@ -280,6 +304,8 @@ function initCursor() {
         if (labelled) {
             const text = labelled.dataset.cursor;
             label.textContent = state.lang === 'en' ? (CURSOR_EN[text] || text) : text;
+            // O círculo cresce com o texto para a palavra nunca encostar na borda.
+            cursor.style.setProperty('--cursor-size', `${Math.max(76, Math.ceil(label.offsetWidth * 1.15 + 26))}px`);
         }
 
         const project = e.target.closest('.project[data-preview]');
@@ -488,6 +514,7 @@ function init() {
     splitChars();
     initLanguage();
     if (!dom.words) splitWords();
+    updateWhatsLinks();
     initIntro();
     initTicker();
     initReveal();
